@@ -1,0 +1,12 @@
+pluginManagement {
+    repositories {
+        maven { url 'https://maven.fabricmc.net/' }
+        gradlePluginPortal()
+    }
+}
+
+plugins {
+    id 'net.fabricmc.fabric-loom' version '1.15-SNAPSHOT' apply false
+}
+
+rootProject.name = 'trim-powers'

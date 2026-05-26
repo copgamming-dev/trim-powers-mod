@@ -1,0 +1,34 @@
+plugins {
+    id 'net.fabricmc.fabric-loom' version '1.15-SNAPSHOT'
+    id 'maven-publish'
+}
+
+version = '1.0.0'
+group = 'com.trimpowers'
+
+base {
+    archivesName = 'trim-powers'
+}
+
+repositories {
+    maven { url 'https://maven.fabricmc.net/' }
+}
+
+dependencies {
+    minecraft 'com.mojang:minecraft:26.1'
+    // No mappings line needed - 26.1 is fully unobfuscated
+    implementation 'net.fabricmc:fabric-loader:0.18.6'
+    implementation "net.fabricmc.fabric-api:fabric-api:0.145.1+26.1"
+}
+
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('fabric.mod.json') {
+        expand 'version': project.version
+    }
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_25
+    targetCompatibility = JavaVersion.VERSION_25
+}

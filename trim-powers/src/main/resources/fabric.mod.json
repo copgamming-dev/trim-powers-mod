@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "trim_powers",
+  "version": "1.0.0",
+  "name": "Trim Powers",
+  "description": "Armor trims grant powers — fully server-side!",
+  "authors": ["YourName"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main":   ["com.trimpowers.TrimPowersMod"],
+    "client": ["com.trimpowers.TrimPowersClient"]
+  },
+  "mixins": [
+    "trim_powers.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.6",
+    "fabric-api": "*",
+    "minecraft": "~26.1"
+  }
+}

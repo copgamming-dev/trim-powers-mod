@@ -1,0 +1,8 @@
+{
+  "key.trim_powers.tide_wave":    "Tide Wave",
+  "key.trim_powers.eye_beam":     "Eye Beam (Hold)",
+  "key.trim_powers.host_menu":    "Host: Open Disguise Menu",
+  "key.trim_powers.revolver_fire":"Revolver: Fire (Hold)",
+  "key.trim_powers.cannon_fire":  "Coast: Fire Cannons",
+  "category.trim_powers": "Trim Powers"
+}
